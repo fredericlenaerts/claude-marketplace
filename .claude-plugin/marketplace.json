@@ -1,0 +1,27 @@
+{
+	"name": "fredericlenaerts",
+	"owner": {
+		"name": "fredericlenaerts"
+	},
+	"metadata": {
+		"description": "My Claude Code plugins. Enable one or both."
+	},
+	"plugins": [
+		{
+			"name": "coding-skills",
+			"source": {
+				"source": "github",
+				"repo": "fredericlenaerts/coding-skills"
+			},
+			"description": "Personal Claude Code skills for coding and the subagents they use."
+		},
+		{
+			"name": "mv-skills",
+			"source": {
+				"source": "github",
+				"repo": "fredericlenaerts/mv-skills"
+			},
+			"description": "Claude Code skills for Mobile Vikings processes: Jira, Confluence and the FE board. Needs coding-skills."
+		}
+	]
+}
