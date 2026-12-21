@@ -3,9 +3,6 @@
 The marketplace for my Claude Code plugins. It holds no plugin code. Each
 entry points to the plugin's own repository.
 
-This repository is private, because `mv-skills` is private. You need GitHub
-access to both this repository and `fredericlenaerts/mv-skills`.
-
 ## Install
 
 ```
@@ -23,7 +20,7 @@ for Mobile Vikings work. `mv-skills` calls `coding-skills:grill` and
 | Plugin | Repository | Use |
 |---|---|---|
 | `coding-skills` | [`fredericlenaerts/coding-skills`](https://github.com/fredericlenaerts/coding-skills) (public) | General coding skills: build, debug, clean up, review and answer reviews. |
-| `mv-skills` | `fredericlenaerts/mv-skills` (private) | Mobile Vikings processes: start an FE ticket, and create or update a Jira ticket. |
+| `mv-skills` | [`fredericlenaerts/mv-skills`](https://github.com/fredericlenaerts/mv-skills) (public) | Mobile Vikings processes: start an FE ticket, and create or update a Jira ticket. |
 
 ### coding-skills
 
